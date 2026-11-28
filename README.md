@@ -33,3 +33,9 @@ Entries are saved in local storage for the current browser profile and site addr
 ## Deployment
 
 Serve the public/ folder with a static host. On Vercel, use the repository root as the project root. The included configuration selects public/ as the output directory. No build step is needed.
+
+## AI chat and voice
+
+Choose **Chat with Grove** to start a temporary conversation. Chat uses WebLLM and Llama 3.2 1B Instruct on the device. The first message downloads model files over the internet and requires WebGPU, sufficient storage, and GPU memory. Journal entries are never added to the chat context. Refreshing clears the conversation.
+
+In **Voice settings**, select a male or female voice, preview it, or pick an installed device voice. Playback uses local speech synthesis. When a matching voice cannot be identified, the app offers a local voice with adjusted pitch. Text remains available without speech synthesis. Chat is a reflection tool and can give inaccurate answers.

@@ -1,0 +1,14 @@
+.chat-launch{position:fixed;right:clamp(14px,4vw,64px);bottom:18px;box-shadow:0 4px 18px #183a2529;z-index:1}
+main{padding-bottom:88px}
+#grove-chat{width:min(520px,94vw);max-height:92dvh;overflow:auto}
+#grove-chat h2{margin-bottom:6px}
+#grove-chat select{font:inherit;width:100%;padding:8px;border:1px solid var(--line);background:white;color:var(--ink);border-radius:9px}
+#grove-chat .actions{margin-top:10px}
+.chat-info,#chat-status{font-size:14px}
+.voice-options{border-block:1px solid var(--line);margin:14px 0;padding:10px 0}
+.voice-options summary{cursor:pointer;font-weight:600}.voice-options p{margin-top:8px}
+#chat-log{max-height:31dvh;overflow:auto;display:grid;gap:8px}
+.chat-line{border-radius:12px;background:#ecf2e8;padding:10px 12px;white-space:pre-wrap;overflow-wrap:anywhere}
+.chat-line.user{background:#f2ebe2;margin-left:12%}.chat-line.assistant{margin-right:8%}
+.chat-line strong{display:block;font-size:13px;margin-bottom:2px}
+#chat-status{margin-top:10px}

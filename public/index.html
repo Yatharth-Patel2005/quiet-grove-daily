@@ -1,1 +1,18 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7f8f3"><title>Quiet Grove · Daily wellbeing</title><link rel="stylesheet" href="style.css"></head><body><header><div class="bar"><a href="#today" class="brand"><i data-i="leaf"></i>Quiet Grove</a><nav id="nav"></nav><span class="device"><i data-i="lock"></i> On this device</span></div></header><main id="main"></main><dialog id="modal"><button class="close" aria-label="Close dialog">×</button><div id="inside"></div></dialog><div role="status" id="toast"></div><script src="app.js"></script></body></html>
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7f8f3"><title>Quiet Grove · Daily wellbeing</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="chat.css"></head><body><header><div class="bar"><a href="#today" class="brand"><i data-i="leaf"></i>Quiet Grove</a><nav id="nav"></nav><span class="device"><i data-i="lock"></i> On this device</span></div></header><main id="main"></main><dialog id="modal"><button class="close" aria-label="Close dialog">×</button><div id="inside"></div></dialog><div role="status" id="toast"></div><script src="app.js"></script><button class="btn chat-launch" id="chat-launch" aria-haspopup="dialog">Chat with Grove</button>
+<dialog id="grove-chat" aria-labelledby="chat-title">
+  <button type="button" id="chat-close" class="close" aria-label="Close chat">×</button>
+  <div class="over">AI reflection companion</div><h2 id="chat-title">Chat with Grove</h2>
+  <p class="chat-info">A space to talk things through. AI replies can be mistaken. This chat stays in this tab and clears on refresh.</p>
+  <details class="voice-options"><summary>Voice settings</summary>
+    <label for="voice-mode">Read new replies aloud</label>
+    <select id="voice-mode"><option value="off">Off</option><option value="male">Male voice</option><option value="female">Female voice</option></select>
+    <label for="installed-voice">Device voice</label><select id="installed-voice"></select>
+    <div class="actions"><button class="light" id="preview-voice">Preview voice</button><button class="light" id="stop-voice">Stop audio</button></div>
+    <p class="chat-info" id="voice-info"></p>
+  </details>
+  <div id="chat-log" aria-label="Conversation" role="log"></div>
+  <form id="chat-form"><label for="chat-input">Your message</label><textarea id="chat-input" rows="2" maxlength="700" required placeholder="What’s on your mind?"></textarea>
+  <p class="chat-info">First use downloads a large AI model to this device. Use Wi-Fi and a WebGPU-capable browser.</p>
+  <div class="actions"><button class="btn" id="chat-send">Send message</button><button type="button" id="clear-chat" class="light">Clear chat</button></div></form>
+  <p id="chat-status" role="status"></p>
+</dialog><script type="module" src="chat.js"></script></body></html>
