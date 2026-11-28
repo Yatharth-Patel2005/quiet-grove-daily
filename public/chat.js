@@ -76,7 +76,9 @@ el('chat-form').addEventListener('submit', async event => {
   if (!input || busy) return;
   const turn = revision;
   busy = true;
-  draft.readOnly = el('chat-send').disabled = true;
+  el('chat-send').disabled = true;
+  draft.value = '';
+  draft.focus();
   display('user', input);
   status.textContent = 'Preparing the on-device model…';
   try {
@@ -93,22 +95,24 @@ el('chat-form').addEventListener('submit', async event => {
     if (!reply) throw new Error('empty');
     messages.push(user, { role: 'assistant', content: reply });
     display('assistant', reply);
-    draft.value = '';
     status.textContent = '';
     speak(reply);
   } catch (error) {
     if (turn !== revision) return;
-    el('chat-log').lastElementChild?.remove();
+    if (!draft.value) {
+      draft.value = input;
+      el('chat-log').lastElementChild?.remove();
+    }
     status.textContent = error.message === 'gpu' ?
-      'AI chat needs WebGPU. Try desktop Edge or Chrome with graphics acceleration enabled. Your draft is still here.' :
-      'The model could not finish. Check your connection and available device memory, then retry. Your draft is still here.';
+      'AI chat needs WebGPU. Try desktop Edge or Chrome with graphics acceleration enabled.' :
+      'The model could not finish. Check your connection and available device memory, then retry.';
   } finally {
     busy = false;
-    draft.readOnly = el('chat-send').disabled = false;
+    el('chat-send').disabled = false;
   }
 });
 
-el('chat-launch').onclick = () => {panel.showModal(); availableVoices();};
+el('chat-launch').onclick = () => {panel.showModal(); draft.focus(); availableVoices();};
 el('chat-close').onclick = () => panel.close();
 panel.addEventListener('close', () => speech?.cancel());
 el('clear-chat').onclick = () => {
