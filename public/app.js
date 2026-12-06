@@ -3,7 +3,7 @@ function icon(k){return '<svg class="ico" aria-hidden="true" viewBox="0 0 24 24"
 document.querySelectorAll('[data-i]').forEach(e=>e.innerHTML=icon(e.dataset.i));
 const moods=['Low','Uneasy','Okay','Good','Great'], colors=['#b9c8de','#d8c7e1','#e0d6b8','#bdd6b3','#ebc381'];
 function face(i){return '<svg class="face" aria-hidden="true" viewBox="0 0 48 48"><circle cx="24" cy="24" r="23" fill="'+colors[i]+'"/><g stroke="#34443a" stroke-linecap="round" stroke-width="2.2" fill="none"><path d="'+(i===4?'M12 20q3-6 6 0m12 0q3-6 6 0':'M16 18v2m16-2v2')+'"/><path d="'+['M16 33q8-10 16 0','M19 30q4-4 10-2','M18 29h12','M17 28q7 8 14 0','M15 27q9 16 18 0z'][i]+'"/></g></svg>'}
-const key='quiet-grove.entries.v1',main=document.querySelector('main'),modal=document.querySelector('dialog'),inside=document.querySelector('#inside');let entries=[],storageOK=true;
+const key='quiet-grove.entries.v1',main=document.querySelector('main'),modal=document.querySelector('#modal'),inside=document.querySelector('#inside');let entries=[],storageOK=true;
 try{entries=JSON.parse(localStorage.getItem(key)||'[]');if(!Array.isArray(entries))throw Error()}catch{storageOK=false}
 const fmt=(d,opts)=>new Date(d).toLocaleDateString(undefined,opts);
 function save(rows){try{if(!storageOK)throw Error();localStorage.setItem(key,JSON.stringify(rows));entries=rows;return true}catch{alert('This browser could not save your entry. Copy your text before closing.');return false}}
