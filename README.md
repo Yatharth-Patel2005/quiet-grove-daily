@@ -1,5 +1,7 @@
 # Quiet Grove
 
+[Open Quiet Grove](https://quiet-grove-daily.vercel.app/) · Pick a mood, then open the weekly view to check today’s entry. Use a sample note when demonstrating the app to others.
+
 A browser-based wellbeing journal with mood check-ins, a seven-day overview, and five short guided practices. [Open Quiet Grove](https://quiet-grove-daily.vercel.app).
 
 [![Quiet Grove daily check-in](https://github.com/user-attachments/assets/d3453261-053c-4f50-8235-238c74eda1a0)](https://quiet-grove-daily.vercel.app/)
