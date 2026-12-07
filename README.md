@@ -2,6 +2,8 @@
 
 A browser-based wellbeing journal with mood check-ins, a seven-day overview, and five short guided practices. [Open Quiet Grove](https://quiet-grove-daily.vercel.app).
 
+[![Quiet Grove daily check-in](https://github.com/user-attachments/assets/d3453261-053c-4f50-8235-238c74eda1a0)](https://quiet-grove-daily.vercel.app/)
+
 ## Using the app
 
 Choose a mood on the Today tab and optionally add a note. Open Journal to write a longer reflection, revisit earlier entries, or delete an entry. In Practices, choose a one-minute breathing timer, a grounding exercise, or one of three journal practices. **Unpack a thought** revisits an event, **Find a small next step** turns a task into a five-minute action, and **Remember a good moment** records a detail you appreciated. Reflection answers can be saved together as one journal entry.
