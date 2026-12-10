@@ -2,13 +2,13 @@
 
 [Open Quiet Grove](https://quiet-grove-daily.vercel.app/) · Pick a mood, then open the weekly view to check today’s entry. Use a sample note when demonstrating the app to others.
 
-A browser-based wellbeing journal with mood check-ins, a seven-day overview, and seven short guided practices. [Open Quiet Grove](https://quiet-grove-daily.vercel.app).
+A browser-based wellbeing journal with mood check-ins, a seven-day overview, and eight short guided practices. [Open Quiet Grove](https://quiet-grove-daily.vercel.app).
 
 [![Quiet Grove daily check-in](https://github.com/user-attachments/assets/d3453261-053c-4f50-8235-238c74eda1a0)](https://quiet-grove-daily.vercel.app/)
 
 ## Using the app
 
-Choose a mood on the Today tab and optionally add a note. Open Journal to write a longer reflection, revisit earlier entries, or delete an entry. In Practices, choose a one-minute breathing timer, a grounding exercise, or one of five journal practices. **Unpack a thought** revisits an event, **Find a small next step** turns a task into a five-minute action, and **Remember a good moment** records a detail you appreciated. **Put a request into words** lets you draft a specific request for help. In **Give an object a museum label**, you look for a sign of use on an everyday object and write a caption for a visitor. Reflection answers can be saved together as one journal entry.
+Choose a mood on the Today tab and optionally add a note. Open Journal to write a longer reflection, revisit earlier entries, or delete an entry. In Practices, choose a one-minute breathing timer, a grounding exercise, or one of six journal practices. **Unpack a thought** revisits an event, **Find a small next step** turns a task into a five-minute action, and **Remember a good moment** records a detail you appreciated. **Put a request into words** lets you draft a specific request for help. In **Give an object a museum label**, you look for a sign of use on an everyday object and write a caption for a visitor. **Find a value in a small choice** invites you to revisit an everyday decision and name what mattered to you at the time. Reflection answers can be saved together as one journal entry.
 
 ## Prerequisites and local setup
 
