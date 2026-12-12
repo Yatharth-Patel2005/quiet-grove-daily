@@ -9,7 +9,7 @@ const fmt=(d,opts)=>new Date(d).toLocaleDateString(undefined,opts);
 function save(rows){try{if(!storageOK)throw Error();localStorage.setItem(key,JSON.stringify(rows));entries=rows;return true}catch{alert('This browser could not save your entry. Copy your text before closing.');return false}}
 let timeout,timer;function notice(t){clearTimeout(timeout);toast.textContent=t;timeout=setTimeout(()=>toast.textContent='',2700)}
 const escapeHtml=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const practices=['A minute to breathe','Notice your surroundings','Unpack a thought','Find a small next step','Remember a good moment','Put a request into words','Give an object a museum label','Find a value in a small choice'], meta=['Breathing · 1 min','Grounding · 3 steps','Reflection · 3 prompts','Planning · 3 prompts','Gratitude · 3 prompts','Support · 3 prompts','Observation · 3 prompts','Values · 3 prompts'];
+const practices=['A minute to breathe','Notice your surroundings','Unpack a thought','Find a small next step','Remember a good moment','Put a request into words','Give an object a museum label','Find a value in a small choice','Keep a question from today'], meta=['Breathing · 1 min','Grounding · 3 steps','Reflection · 3 prompts','Planning · 3 prompts','Gratitude · 3 prompts','Support · 3 prompts','Observation · 3 prompts','Values · 3 prompts','Curiosity · 3 prompts'];
 const art=[
 '<circle cx="200" cy="52" r="40" fill="#d3e2d2"/><g fill="none" stroke="#749a87" stroke-width="2"><path d="M45 90Q100 70 135 60T218 50T330 18"/><path d="M80 102Q130 88 155 72T241 65T350 30"/><path d="M70 65Q109 61 137 40T215 28T292 3"/></g><path d="M200 60q36 0 47-27-33-3-47 27z" fill="#7a9c79"/>',
 '<circle cx="195" cy="36" r="23" fill="#f9d69c"/><path d="M0 115Q76 44 162 78T360 44V120Z" fill="#ccae91"/><path d="M0 107Q95 82 153 95T360 67V120H0Z" fill="#b99176"/><g fill="#a58e81"><ellipse cx="188" cy="87" rx="42" ry="12"/><ellipse cx="190" cy="69" rx="30" ry="11" fill="#bdab9b"/><ellipse cx="191" cy="53" rx="19" ry="8" fill="#ddc6ab"/></g>',
@@ -46,6 +46,11 @@ const questionsByPractice = {
     'Recall a small choice you made today, perhaps between speaking up and listening, or hurrying and taking your time. What did you choose?',
     'Think back to the moment you decided. What mattered enough to you to tip the balance?',
     'Give that something a name in your own words. Finish the line “In that moment I cared about…” and keep the wording that feels most like yours.'
+  ],
+  8: [
+    'Think of something you wondered about today, even for a second. Where were you when it caught your attention?',
+    'What detail made you curious? It could be a word someone used, a pattern you noticed, or something that surprised you.',
+    'Write the question you would put on a slip of paper to keep for later. You can leave it unanswered.'
   ]
 };
 const questions = questionsByPractice[i];
